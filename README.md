@@ -5,7 +5,7 @@ Complemento independiente de Blender que traduce al castellano la interfaz de
 
 ## Instalación
 1. Instala el Home Builder 5 original.
-2. Descarga este repositorio como ZIP (rama `complemento-es`) e instálalo en
+2. Descarga este repositorio como ZIP e instálalo en
    Preferencias > Add-ons > Instalar desde disco.
 3. En Preferencias > Interfaz > Traducción: idioma Español (España) y activa **Interfaz**.
 
